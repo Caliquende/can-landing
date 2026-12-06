@@ -1,3 +1,4 @@
+from selenium.webdriver.common.action_chains import ActionChains
 from selenium.webdriver.support.ui import WebDriverWait
 from tests.selenium.config import settings
 from tests.selenium.data import landing_data
@@ -306,3 +307,20 @@ def test_turkish_page_opens_in_turkish_with_seo_tags(driver):
     assert canonical.get_attribute("href") == "https://can.is-a.dev/tr"
     hreflang_en = driver.find_element(By.CSS_SELECTOR, "link[hreflang=en]")
     assert hreflang_en.get_attribute("href") == "https://can.is-a.dev/"
+
+
+def test_tc_labels_show_test_case_popup_on_hover_in_both_languages(driver):
+    landing_page = LandingPage(driver)
+
+    for url, lang_key in ((settings.BASE_URL, "english"), (settings.TR_URL, "turkish")):
+        driver.get(url)
+        for tc_id, expected_title in landing_data.TC_TOOLTIPS[lang_key].items():
+            trigger = landing_page.tc_trigger(tc_id)
+            tooltip = landing_page.tc_tooltip(tc_id)
+            driver.execute_script(
+                "arguments[0].scrollIntoView({block: 'center'});", trigger
+            )
+            landing_page.assert_hidden(tooltip)
+            ActionChains(driver).move_to_element(trigger).perform()
+            WebDriverWait(driver, 5).until(lambda d, el=tooltip: el.is_displayed())
+            assert expected_title in tooltip.text

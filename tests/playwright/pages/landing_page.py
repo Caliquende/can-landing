@@ -57,3 +57,9 @@ class LandingPage(BasePage):
 
     def switch_language(self, language):
         self.language_button(language).click()
+
+    def tc_trigger(self, tc_id):
+        return self.page.locator(locators.TC_TRIGGER_TPL.format(tc_id=tc_id))
+
+    def tc_tooltip(self, tc_id):
+        return self.page.locator(locators.TC_TOOLTIP_TPL.format(tc_id=tc_id))

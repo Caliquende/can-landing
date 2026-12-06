@@ -65,7 +65,19 @@
       qa: "This page is tested too — Pytest, Playwright and Selenium check loading, navigation, both languages, metadata and layouts.",
       contactLabel: "contact",
       ctaTitle: "Let's build something that doesn't break.",
-      emailLabel: "Email"
+      emailLabel: "Email",
+      tc1Title: "Experience, Skills & References",
+      tc1d1: "Checks #experience and #skills render.",
+      tc1d2: "Verifies Experience / Deneyim on TR/EN switch.",
+      tc1d3: "Checks the references note in EN & TR.",
+      tc2Title: "Project Cards & Self-Test Note",
+      tc2d1: "Verifies all 5 public project titles render.",
+      tc2d2: "Checks the pytest badge and QA note in EN & TR.",
+      tc2d3: "Checks CSS, JS, icon, portrait and CV files exist.",
+      tc3Title: "Contact Links & Target Security",
+      tc3d1: "Verifies mailto:, LinkedIn and GitHub URLs.",
+      tc3d2: 'Enforces target="_blank" with rel="noreferrer".',
+      tc3d3: "Checks #contact anchor resolves to this section."
     },
     tr: {
       title: "Hamdi Can Ernalbantoğulları — QA Mühendisi & SDET | Yazılım Testi ve Test Otomasyonu",
@@ -127,7 +139,19 @@
       qa: "Bu sayfa da test ediliyor — Pytest, Playwright ve Selenium yüklemeyi, gezinmeyi, iki dili, metadata'yı ve düzenleri kontrol ediyor.",
       contactLabel: "iletişim",
       ctaTitle: "Bozulmayan bir şey inşa edelim.",
-      emailLabel: "E-posta"
+      emailLabel: "E-posta",
+      tc1Title: "Deneyim, Araç Kutusu ve Referanslar",
+      tc1d1: "#experience ve #skills bölümlerinin yüklendiğini doğrular.",
+      tc1d2: "TR/EN geçişinde Experience / Deneyim başlığını kontrol eder.",
+      tc1d3: "Referans notunun EN ve TR göründüğünü doğrular.",
+      tc2Title: "Proje Kartları ve Sayfa Test Notu",
+      tc2d1: "5 herkese açık proje başlığının görünürlüğünü doğrular.",
+      tc2d2: "Pytest rozetini ve test notunu EN/TR kontrol eder.",
+      tc2d3: "CSS, JS, simge, fotoğraf ve CV dosyalarının varlığını doğrular.",
+      tc3Title: "İletişim Bağlantıları ve Güvenli Hedefler",
+      tc3d1: "mailto:, LinkedIn ve GitHub adreslerini doğrular.",
+      tc3d2: 'Dış linklerde target="_blank" ve rel="noreferrer" kuralını kontrol eder.',
+      tc3d3: "Üst menüdeki #contact bağlantısının bu bölüme ulaştığını doğrular."
     }
   };
 

@@ -92,12 +92,33 @@
 
     <section id="experience" class="section">
       <div class="wrap">
-        <p class="label">
-          <span class="mono">TC-01</span>
+        <div class="label">
+          <span class="tc-wrap">
+            <span class="tc-trigger mono" tabindex="0" data-tc="TC-01" aria-describedby="tc-tip-01">TC-01<span class="tc-info-icon" aria-hidden="true">i</span></span>
+            <span class="tc-tip" id="tc-tip-01" role="tooltip" data-tc-tip="TC-01">
+              <span class="tc-tip-head mono"><span class="accent">TC-01</span><span class="tc-tip-status">✓ pass</span></span>
+              <span class="tc-tip-title" data-i18n="tc1Title">Experience, Skills &amp; References</span>
+              <span class="tc-tip-list">
+                <span class="tc-tip-item">
+                  <span class="tc-tip-name mono">✓ test_loads_page_and_renders_main_sections</span>
+                  <span class="tc-tip-desc" data-i18n="tc1d1">Checks #experience and #skills render.</span>
+                </span>
+                <span class="tc-tip-item">
+                  <span class="tc-tip-name mono">✓ test_switches_language_and_updates_visible_state</span>
+                  <span class="tc-tip-desc" data-i18n="tc1d2">Verifies Experience / Deneyim on TR/EN switch.</span>
+                </span>
+                <span class="tc-tip-item">
+                  <span class="tc-tip-name mono">✓ test_reference_note_is_visible_in_both_languages</span>
+                  <span class="tc-tip-desc" data-i18n="tc1d3">Checks the references note in EN &amp; TR.</span>
+                </span>
+              </span>
+              <span class="tc-tip-foot mono">Pytest · Playwright · Selenium · GitHub CI</span>
+            </span>
+          </span>
           <span class="rule" aria-hidden="true"></span>
           <span class="chip pass-bg mono">✓ pass</span>
           <span class="sr-only" data-i18n="expTitle">Experience</span>
-        </p>
+        </div>
         <h2 class="h2" data-i18n="expTitle">Experience</h2>
 
         <div class="jobs">
@@ -163,12 +184,33 @@
 
     <section id="projects" class="section section-alt">
       <div class="wrap">
-        <p class="label">
-          <span class="mono">TC-02</span>
+        <div class="label">
+          <span class="tc-wrap">
+            <span class="tc-trigger mono" tabindex="0" data-tc="TC-02" aria-describedby="tc-tip-02">TC-02<span class="tc-info-icon" aria-hidden="true">i</span></span>
+            <span class="tc-tip" id="tc-tip-02" role="tooltip" data-tc-tip="TC-02">
+              <span class="tc-tip-head mono"><span class="accent">TC-02</span><span class="tc-tip-status">✓ pass</span></span>
+              <span class="tc-tip-title" data-i18n="tc2Title">Project Cards &amp; Self-Test Note</span>
+              <span class="tc-tip-list">
+                <span class="tc-tip-item">
+                  <span class="tc-tip-name mono">✓ test_project_cards_keep_expected_public_project_titles</span>
+                  <span class="tc-tip-desc" data-i18n="tc2d1">Verifies all 5 public project titles render.</span>
+                </span>
+                <span class="tc-tip-item">
+                  <span class="tc-tip-name mono">✓ test_tested_page_note_is_visible_in_both_languages</span>
+                  <span class="tc-tip-desc" data-i18n="tc2d2">Checks the pytest badge and QA note in EN &amp; TR.</span>
+                </span>
+                <span class="tc-tip-item">
+                  <span class="tc-tip-name mono">✓ test_static_assets_exist_on_disk</span>
+                  <span class="tc-tip-desc" data-i18n="tc2d3">Checks CSS, JS, icon, portrait and CV files exist.</span>
+                </span>
+              </span>
+              <span class="tc-tip-foot mono">Pytest · Playwright · Selenium · GitHub CI</span>
+            </span>
+          </span>
           <span class="rule" aria-hidden="true"></span>
           <span class="chip pass-bg mono">✓ pass</span>
           <span class="sr-only" data-i18n="projTitle">Projects</span>
-        </p>
+        </div>
         <h2 class="h2" data-i18n="projTitle">Projects</h2>
 
         <div class="proj-grid">
@@ -207,12 +249,33 @@
 
     <section id="contact" class="section">
       <div class="wrap">
-        <p class="label">
-          <span class="mono">TC-03</span>
+        <div class="label">
+          <span class="tc-wrap">
+            <span class="tc-trigger mono" tabindex="0" data-tc="TC-03" aria-describedby="tc-tip-03">TC-03<span class="tc-info-icon" aria-hidden="true">i</span></span>
+            <span class="tc-tip" id="tc-tip-03" role="tooltip" data-tc-tip="TC-03">
+              <span class="tc-tip-head mono"><span class="accent">TC-03</span><span class="tc-tip-status">✓ pass</span></span>
+              <span class="tc-tip-title" data-i18n="tc3Title">Contact Links &amp; Target Security</span>
+              <span class="tc-tip-list">
+                <span class="tc-tip-item">
+                  <span class="tc-tip-name mono">✓ test_key_contact_and_external_links_are_configured</span>
+                  <span class="tc-tip-desc" data-i18n="tc3d1">Verifies mailto:, LinkedIn and GitHub URLs.</span>
+                </span>
+                <span class="tc-tip-item">
+                  <span class="tc-tip-name mono">✓ test_external_links_use_expected_blank_target_policy</span>
+                  <span class="tc-tip-desc" data-i18n="tc3d2">Enforces target="_blank" with rel="noreferrer".</span>
+                </span>
+                <span class="tc-tip-item">
+                  <span class="tc-tip-name mono">✓ test_navigation_bar_anchors_point_to_existing_sections</span>
+                  <span class="tc-tip-desc" data-i18n="tc3d3">Checks #contact anchor resolves to this section.</span>
+                </span>
+              </span>
+              <span class="tc-tip-foot mono">Pytest · Playwright · Selenium · GitHub CI</span>
+            </span>
+          </span>
           <span class="rule" aria-hidden="true"></span>
           <span class="chip pass-bg mono">✓ pass</span>
           <span class="sr-only" data-i18n="contactLabel">contact</span>
-        </p>
+        </div>
         <h2 class="cta display" data-i18n="ctaTitle">Let's build something that doesn't break.</h2>
         <div class="actions">
           <a class="btn btn-primary" href="mailto:c.ernal@hotmail.com" aria-label="Email" data-i18n-aria="emailLabel">c.ernal@hotmail.com</a>

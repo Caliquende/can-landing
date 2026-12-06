@@ -58,3 +58,16 @@ PAGE_ASSETS = [
 ]
 
 MIN_EXTERNAL_LINKS = 2
+
+TC_TOOLTIPS = {
+    "english": {
+        "TC-01": "test_loads_page_and_renders_main_sections",
+        "TC-02": "test_project_cards_keep_expected_public_project_titles",
+        "TC-03": "test_key_contact_and_external_links_are_configured",
+    },
+    "turkish": {
+        "TC-01": "Deneyim, Araç Kutusu ve Referanslar",
+        "TC-02": "Proje Kartları ve Sayfa Test Notu",
+        "TC-03": "İletişim Bağlantıları ve Güvenli Hedefler",
+    },
+}

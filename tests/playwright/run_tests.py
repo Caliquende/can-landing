@@ -30,6 +30,7 @@ SMOKE_TESTS = {
     "test_cv_download_and_portrait_are_wired_up",
     "test_mobile_viewport_keeps_primary_content_and_controls_visible",
     "test_portrait_is_hidden_on_mobile_and_visible_on_desktop",
+    "test_tc_labels_show_test_case_popup_on_hover_in_both_languages",
 }
 
 

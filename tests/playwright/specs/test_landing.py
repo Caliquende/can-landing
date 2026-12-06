@@ -278,3 +278,23 @@ def test_turkish_page_opens_in_turkish_with_seo_tags(page):
     expect(page.locator("link[rel=canonical]")).to_have_attribute("href", "https://can.is-a.dev/tr")
     expect(page.locator("link[hreflang=en]")).to_have_attribute("href", "https://can.is-a.dev/")
     expect(page.locator("link[hreflang=x-default]")).to_have_attribute("href", "https://can.is-a.dev/")
+
+
+def test_tc_labels_show_test_case_popup_on_hover_in_both_languages(page):
+    landing_page = LandingPage(page)
+
+    landing_page.goto()
+    for tc_id, expected_title in landing_data.TC_TOOLTIPS["english"].items():
+        tooltip = landing_page.tc_tooltip(tc_id)
+        expect(tooltip).not_to_be_visible()
+        landing_page.tc_trigger(tc_id).hover()
+        expect(tooltip).to_be_visible()
+        expect(tooltip).to_contain_text(expected_title)
+
+    page.goto(settings.TR_URL)
+    for tc_id, expected_title in landing_data.TC_TOOLTIPS["turkish"].items():
+        tooltip = landing_page.tc_tooltip(tc_id)
+        expect(tooltip).not_to_be_visible()
+        landing_page.tc_trigger(tc_id).hover()
+        expect(tooltip).to_be_visible()
+        expect(tooltip).to_contain_text(expected_title)
